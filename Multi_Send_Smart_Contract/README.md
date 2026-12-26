@@ -1,17 +1,17 @@
-# 💸 Multi-Send Smart Contract
+# Multi-Send Smart Contract
 
 <p align="center"><img src="assets/flow.svg" alt="Ether split between three addresses" width="800"></p>
 
 Send Ether once and split it equally between many addresses.
 
-## ✨ Safety checks
+## Safety checks
 
 - Rejects an empty list, a zero address, or too little Ether.
 - Checks every transfer. If one fails, the whole transaction is undone.
 - Returns any remainder to the sender.
 - Very long lists can exceed the block gas limit, so send in smaller batches.
 
-## 🧪 Test in Remix
+## Test in Remix
 
 1. Open https://remix.ethereum.org, create `MultiSend.sol` and paste the contract.
 2. Compile with `0.8.24`.
@@ -26,7 +26,7 @@ Send Ether once and split it equally between many addresses.
 6. Open the account list. Each of the three addresses should have 1 ETH more, and the sender about 3 ETH less (plus gas).
 7. Error test: set Value to `0` and call again. It should fail with `Not enough Ether`.
 
-## 💻 Automated tests
+## Automated tests
 
 ```bash
 npm install
