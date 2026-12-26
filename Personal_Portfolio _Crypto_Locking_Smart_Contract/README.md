@@ -1,4 +1,4 @@
-# 🔐 Crypto Locking Smart Contract
+# Crypto Locking Smart Contract
 
 <p align="center"><img src="assets/lock.svg" alt="Animated lock opening after the lock time" width="800"></p>
 
