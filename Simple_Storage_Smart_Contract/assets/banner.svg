@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle;fill:#fff}
+.t{font-size:42px;font-weight:700;animation:in 1.2s ease-out both}
+.s{font-size:18px;fill:#a5b4fc;animation:pulse 2.5s ease-in-out infinite}
+.b{fill:#6366f1;opacity:.35;animation:float 4s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes float{50%{transform:translateY(-18px)}}
+</style>
+<rect width="800" height="180" rx="16" fill="#0f172a"/>
+<rect class="b" x="50" y="70" width="44" height="44" rx="8"/>
+<rect class="b" x="120" y="105" width="28" height="28" rx="6" style="animation-delay:-1s"/>
+<rect class="b" x="706" y="55" width="44" height="44" rx="8" style="animation-delay:-2s"/>
+<rect class="b" x="655" y="112" width="28" height="28" rx="6" style="animation-delay:-3s"/>
+<text class="t" x="400" y="88">Simple Storage</text>
+<text class="s" x="400" y="128">Solidity Smart Contract: increment, decrement, read</text>
+</svg>

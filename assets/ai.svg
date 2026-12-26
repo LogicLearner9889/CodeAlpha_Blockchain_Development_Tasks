@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="160" height="160">
+<style>
+.a{transform-origin:100px 100px;animation:p 2.4s ease-in-out infinite}
+.b{transform-origin:154px 48px;animation:p 2.4s ease-in-out -.8s infinite}
+.c{transform-origin:48px 150px;animation:p 2.4s ease-in-out -1.6s infinite}
+.r{transform-origin:100px 100px;animation:s 8s linear infinite}
+@keyframes p{50%{transform:scale(.7);opacity:.6}}
+@keyframes s{to{transform:rotate(360deg)}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+<circle class="r" cx="100" cy="100" r="88" fill="none" stroke="url(#g)" stroke-width="4" stroke-dasharray="90 50"/>
+<path class="a" fill="url(#g)" d="M100 40Q108 92 160 100Q108 108 100 160Q92 108 40 100Q92 92 100 40Z"/>
+<path class="b" fill="url(#g)" d="M154 28Q157 45 174 48Q157 51 154 68Q151 51 134 48Q151 45 154 28Z"/>
+<path class="c" fill="url(#g)" d="M48 132Q51 147 66 150Q51 153 48 168Q45 153 30 150Q45 147 48 132Z"/>
+</svg>

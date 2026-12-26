@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" width="800" height="230">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#fff;font-size:18px}
+rect.bar{transform-origin:200px 0;animation:grow 4s ease-out infinite}
+.w{animation:win 4s infinite}
+@keyframes grow{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
+@keyframes win{0%,60%{opacity:0}70%,100%{opacity:1}}
+</style>
+<rect width="800" height="230" rx="16" fill="#0f172a"/>
+<text x="40" y="45" font-weight="700">Poll: Best language?</text>
+<text x="40" y="100">Solidity</text><rect class="bar" x="200" y="80" width="420" height="30" rx="6" fill="#6366f1"/>
+<text x="40" y="150">Rust</text><rect class="bar" x="200" y="130" width="230" height="30" rx="6" fill="#f97316"/>
+<text class="w" x="200" y="200">🏆 Winner after the deadline: Solidity</text>
+</svg>

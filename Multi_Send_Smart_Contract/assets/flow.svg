@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle;fill:#fff;font-size:18px}
+line{stroke:#6366f1;stroke-width:3;stroke-dasharray:8 8;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}
+</style>
+<rect width="800" height="260" rx="16" fill="#0f172a"/>
+<text x="400" y="34">Multi-Send: 3 ETH split 3 ways</text>
+<line x1="180" y1="140" x2="330" y2="140"/>
+<line x1="470" y1="140" x2="620" y2="70"/><line x1="470" y1="140" x2="620" y2="140"/><line x1="470" y1="140" x2="620" y2="210"/>
+<rect x="60" y="110" width="120" height="60" rx="12" fill="#334155"/><text x="120" y="146">Sender</text>
+<rect x="330" y="105" width="140" height="70" rx="12" fill="#4f46e5"/><text x="400" y="146">MultiSend</text>
+<g fill="#16a34a"><rect x="620" y="48" width="130" height="44" rx="10"/><rect x="620" y="118" width="130" height="44" rx="10"/><rect x="620" y="188" width="130" height="44" rx="10"/></g>
+<text x="685" y="76">+1 ETH</text><text x="685" y="146">+1 ETH</text><text x="685" y="216">+1 ETH</text>
+<circle r="10" fill="#facc15"><animateMotion dur="3s" repeatCount="indefinite" path="M180 140H400L620 70"/></circle>
+<circle r="10" fill="#facc15"><animateMotion dur="3s" repeatCount="indefinite" path="M180 140H620"/></circle>
+<circle r="10" fill="#facc15"><animateMotion dur="3s" repeatCount="indefinite" path="M180 140H400L620 210"/></circle>
+</svg>

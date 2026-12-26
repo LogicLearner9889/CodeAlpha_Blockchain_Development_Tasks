@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#fff;font-size:20px;text-anchor:middle}
+.sh{animation:open 6s infinite}.l{animation:l 6s infinite}.u{animation:u 6s infinite}
+.bar{transform-origin:200px 0;animation:fill 6s linear infinite}
+@keyframes open{0%,60%,100%{transform:none}70%,90%{transform:translateY(-22px)}}
+@keyframes l{0%,60%,95%,100%{opacity:1}61%,94%{opacity:0}}
+@keyframes u{0%,60%,95%,100%{opacity:0}61%,94%{opacity:1}}
+@keyframes fill{0%{transform:scaleX(0)}60%,95%{transform:scaleX(1)}}
+</style>
+<rect width="800" height="240" rx="16" fill="#0f172a"/>
+<path class="sh" d="M370 100V75a30 30 0 0 1 60 0v25" fill="none" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="350" y="95" width="100" height="75" rx="12" fill="#facc15"/>
+<circle cx="400" cy="132" r="10" fill="#0f172a"/>
+<rect x="200" y="190" width="400" height="10" rx="5" fill="#334155"/>
+<rect class="bar" x="200" y="190" width="400" height="10" rx="5" fill="#22c55e"/>
+<text class="l" x="400" y="228">🔒 Locked: withdrawal blocked</text>
+<text class="u" x="400" y="228">🔓 Time passed: withdrawal allowed</text>
+</svg>
