@@ -2,7 +2,7 @@
 
 A small Solidity project that stores an integer, increases or decreases it by 1, and lets anyone read it.
 
-## 🎬 How it works
+## How it works
 
 <p align="center"><img src="assets/counter.svg" alt="Counter going 0, 1, 2, 1" width="800"></p>
 
@@ -14,7 +14,7 @@ flowchart LR
     C -.->|ValueChanged event| L[(Blockchain log)]
 ```
 
-## ✨ Features
+## Features
 
 | Function | What it does | Costs gas? |
 |---|---|---|
@@ -24,7 +24,7 @@ flowchart LR
 
 The value is an `int256`, so it can go below zero.
 
-## 📁 Structure
+## Structure
 
 ```
 simple-storage/
@@ -36,7 +36,7 @@ simple-storage/
 └── package.json
 ```
 
-## 🚀 Run it
+## Run it
 
 Needs Node.js (an LTS version).
 
@@ -54,7 +54,7 @@ npm run node            # terminal 1
 npm run deploy:local    # terminal 2
 ```
 
-## 🧪 Try it in Remix (no install)
+## Try it in Remix (no install)
 
 1. Open https://remix.ethereum.org and create `SimpleStorage.sol`.
 2. Paste the contract code.
@@ -62,6 +62,6 @@ npm run deploy:local    # terminal 2
 4. **Deploy & Run** tab: pick a Remix VM and click **Deploy**.
 5. Click `value` (0), `increment`, `value` (1), `decrement`, `value` (0).
 
-## 📜 License
+## License
 
 MIT
